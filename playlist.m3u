@@ -1,8 +1,4 @@
-#EXTM3U billed-msg="M3U PLAYLIST BY: MATT"
-
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_PH1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz, https://epgshare01.online/epgshare01/epg_ripper_US1.xml.gz, https://wasabi-egg.b-cdn.net/ASIA_CONVERGE.xml"
-
-**********LOCAL**********
 
 #EXTINF:-1 tvg-id="tv5" tvg-logo="https://qp-pldt-image-resizer-cloud-prod.akamaized.net/image/E55A97A2-C9E1-11EC-9D64-0242AC120002/0-16x9.jpg?width=1980" group-title="LOCAL",TV5
 #KODIPROP:inputstream.adaptive.license_type=clearkey
